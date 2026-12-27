@@ -1,25 +1,12 @@
-PrepPilot PWA — NEET-PG / INI-CET Manager
+PREPPILOT V2 - EARTHY THEME
 
-INSTALL ON ANDROID
-1. Upload/extract the entire folder to an HTTPS static host (for example, a static website host). PWA installation requires HTTPS (or localhost).
-2. Open the deployed site in Google Chrome on Android.
-3. Use Chrome menu ⋮ > Install app (or Add to Home screen, depending on Chrome version).
-4. Launch PrepPilot from its new home-screen icon.
+Upload the CONTENTS of this folder to the ROOT of the existing GitHub repository. Replace index.html, manifest.webmanifest and sw.js. Upload the icons folder with both PNG files inside it.
 
-DATA COMPATIBILITY
-- This build deliberately preserves Version 1's localStorage key: preppilot_v1.
-- Existing Version 1 data in the same browser origin/profile will be read by this version without a migration.
-- If the deployed URL/origin differs from where Version 1 data was stored, browser storage is separate. In that case, use Review > Export backup in V1 and Review > Import backup in this PWA.
-- Do not clear Chrome site data before exporting a backup.
-- Export backups regularly. Local data is not synced or encrypted.
+IMPORTANT DATA NOTE:
+This version keeps the existing localStorage key (preppilot_v1) and migrates existing subject, GT and study-log data when it opens. It does not sync data between devices. Export a backup from the current app before updating as an extra precaution.
 
-OFFLINE
-- The service worker caches the app shell and same-origin resources after the first successful visit.
-- Open the app online once before relying on offline access.
-- Updates may require closing and reopening the app after the service worker refreshes.
+DAILY PLAN:
+Defaults: 50 + 50 + 30 questions, daily flashcard review, and a mistake-review task. You can add, edit or remove tasks. Set the routine to repeat for 7, 14, or 30 days, or choose a custom end date. The checklist resets for each new day. It is not a forever/permanent routine.
 
-PACKAGE CONTENTS
-- index.html — PrepPilot app
-- manifest.webmanifest — PWA identity and install settings
-- sw.js — offline caching
-- icons/ — app icons
+SUBJECT TRACKING:
+Lectures, first read, five revision cycles, two QBank rounds, PYQs and notes.
